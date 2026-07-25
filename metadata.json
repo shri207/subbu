@@ -1,0 +1,6 @@
+{
+  "name": "Subba Rao Cafe",
+  "description": "Subba Rao Cafe (సుబ్బా రావు కేఫ్) - Fresh Tea, Premium Coffee & Crispy Snacks in Alwal, Hyderabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
